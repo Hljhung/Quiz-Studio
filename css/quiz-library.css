@@ -1,0 +1,123 @@
+/* Menu Tệp dùng chung với menu ⋯ trên điện thoại. */
+#file-menu, .mobile-menu {
+    width:min(296px,calc(100vw - 20px)); min-width:0; padding:8px;
+    border:1px solid #e2dfed; border-radius:16px;
+    box-shadow:0 14px 40px #26164324, 0 3px 8px #241a3910;
+}
+.quiz-files .menu-group-title {
+    font-size:11px; text-transform:uppercase; letter-spacing:.07em;
+    padding:12px 12px 4px; color:#6b7489;
+}
+.quiz-files .menu-item, .mobile-menu .quiz-files button {
+    display:flex; align-items:center; justify-content:flex-start; gap:12px;
+    min-height:42px; padding:9px 12px; color:#28334c; border-radius:10px;
+    font-size:14px; line-height:1.4; font-weight:600;
+}
+.quiz-files .menu-item svg { color:#646d84; flex-shrink:0 }
+.quiz-files .menu-item small { display:block; font-size:12px; color:#5e677e; font-weight:400; margin-top:2px }
+.quiz-files button[data-action=library], .mobile-menu .quiz-files button[data-action=library] {
+    background:#f1edff; color:#5b35af; font-weight:700; font-size:15px; padding-block:12px;
+}
+.quiz-files [data-action=library] svg { color:#7149cd; width:22px; height:22px }
+.quiz-files .menu-item:hover, .mobile-menu .quiz-files button:hover { transform:none; color:#5132a7; background:#f4f2fc }
+.quiz-files .menu-item:hover svg { color:inherit }
+.quiz-files button:focus-visible, .ql :focus-visible { outline:3px solid #9671ec; outline-offset:-2px }
+.qs-backup .ghost-modal-header { background:#6642be }
+.qs-backup summary { cursor:pointer; font-size:14px; font-weight:600; padding-block:5px }
+.qs-backup .ghost-saved-quiz-row { overflow-wrap:anywhere }
+.qs-backup .ghost-modal-body { overflow-wrap:anywhere }
+.qs-backup #gd-import-file { max-width:100% }
+
+/* Dùng dialog để giữ tiêu điểm bàn phím và cho phép nhấn Escape. */
+.ql {
+    --ink:#202940; --muted:#5c687e; --brand:#6740bf; --rule:#e5e7f0;
+    color:var(--ink); background:white; width:min(760px,calc(100vw - 32px));
+    max-width:none; max-height:min(730px,92vh); max-height:min(730px,92dvh);
+    margin:auto; padding:0; border:0; border-radius:20px;
+    box-shadow:0 24px 80px #22194444; font-size:14px; line-height:1.45;
+    overflow:auto; overscroll-behavior:contain;
+}
+.ql[open] { display:flex; flex-direction:column }
+.ql::backdrop { background:rgba(22,20,49,.48) }
+.ql header, .ql footer, .ql-tools, .ql-actions, .ql-row, .ql-tools label { display:flex; align-items:center; gap:10px }
+.ql header { padding:22px 24px 18px; gap:14px }
+.ql h2 { font-size:21px; letter-spacing:-.4px; line-height:1.35; margin-bottom:3px }
+.ql p { color:var(--muted); font-size:13px }
+.ql-brand, .ql-tile {
+    display:grid; place-items:center; width:44px; height:44px; flex:none;
+    background:#ede7ff; color:#603eb4; border-radius:13px; font-size:18px; font-weight:700;
+}
+.ql-brand { background:var(--brand); color:#fff; width:46px; height:46px }
+.ql-brand svg { width:26px; height:26px }
+.ql button, .ql select, .ql input {
+    min-height:40px; min-width:0; padding:9px 13px;
+    border:1px solid #d7dcea; border-radius:10px;
+    background:white; color:#34405a; font-size:14px; line-height:1.25;
+}
+.ql button, .ql select { cursor:pointer; font-weight:600 }
+.ql button:hover { background:#f1edff; color:#5733b0; border-color:#cfc1f7 }
+.ql button:disabled { cursor:wait; opacity:.6 }
+.ql .ql-primary { background:var(--brand); border-color:var(--brand); color:white; min-width:70px }
+.ql .ql-primary:hover { background:#532ca9; color:white; border-color:#532ca9 }
+.ql .ql-close { margin-left:auto; padding:0; flex:none; width:40px; font-size:24px; border:0; background:#f4f5fa }
+.ql-tools { padding:0 24px; flex-wrap:wrap }
+.ql-tools label { border:1px solid #d7dcea; border-radius:10px; padding-left:13px; color:#707c93; flex:1; min-width:160px }
+.ql-tools label:focus-within { border-color:#7953d0; box-shadow:0 0 0 3px #eee8fc }
+.ql-tools input { width:100%; padding-left:0; border:0; outline:none }
+.ql-tools select { min-height:42px; max-width:100% }
+.ql .ql-status { padding:17px 24px 8px; font-size:13px; font-weight:600; overflow-wrap:anywhere }
+.ql .ql-message { background:#fff5d9; color:#774408; margin:4px 24px 10px; padding:10px 12px; overflow-wrap:anywhere; border-radius:8px }
+.ql-list { margin:0 12px; min-height:112px; overflow:auto; padding-bottom:10px; overscroll-behavior:contain }
+.ql-row { border-top:1px solid var(--rule); padding:15px 12px; gap:13px }
+.ql-tile[data-tone="1"] { background:#def6f0; color:#137462 }
+.ql-tile[data-tone="2"] { background:#e3efff; color:#2758ab }
+.ql-tile[data-tone="3"] { background:#fff0d9; color:#9d5810 }
+.ql-info { flex:1; min-width:0; overflow-wrap:anywhere }
+.ql-info strong { font-size:15px }
+.ql-info small { display:inline-block; margin-left:7px; white-space:nowrap; font-size:11px; border-radius:6px; color:#5b36a7; padding:2px 7px; background:#ede8fd }
+.ql-info p { margin-top:4px }
+.ql-actions { gap:6px; flex-wrap:wrap }
+.ql-actions button { padding:8px 10px; font-size:13px }
+.ql .ql-delete, #qd-delete { color:#922323; min-width:44px; min-height:44px }
+#qd-dialog p { margin-block:10px; overflow-wrap:anywhere }
+#qd-dialog footer { gap:8px }
+#qd-dialog button { min-height:44px; min-width:44px }
+.ql .ql-duplicate, .ql .ql-backup { border-color:transparent; background:transparent; color:#6045a7 }
+.ql footer { padding:14px 24px; flex-wrap:wrap; justify-content:flex-end; border-top:1px solid var(--rule); background:#f8f9fc }
+.ql .ql-backup { margin-right:auto; padding-inline:4px }
+.ql-empty { text-align:center; border-top:1px solid var(--rule); padding:28px 16px }
+.ql-empty p { max-width:390px; margin:6px auto 0 }
+.ql-copy { width:min(430px,calc(100vw - 28px)); padding:22px }
+.ql-copy label { display:block; font-weight:600; margin:18px 0 10px }
+.ql-copy input { display:block; width:100%; margin-top:6px; font-size:16px }
+.ql-copy footer { background:white; margin-top:16px; padding:14px 0 0 }
+.ql-copy .ql-message { margin:8px 0 }
+@media(max-width:1000px) {
+    .mobile-menu .quiz-files button, .ql button, .ql select, .ql input { min-height:44px }
+    .ql input { font-size:16px }
+}
+@media(max-width:680px) {
+    .ql:not(.ql-copy) { width:100%; max-height:95dvh; margin:auto 0 0; border-radius:20px 20px 0 0 }
+    .ql header { padding:16px; gap:10px }
+    .ql-brand { width:38px; height:38px; border-radius:11px }
+    .ql h2 { font-size:18px }
+    .ql-tools { padding:0 16px; gap:8px }
+    .ql-tools select { font-size:13px; padding:6px; min-height:46px }
+    .ql .ql-status { padding:10px 16px 6px }
+    .ql-row { padding:13px 4px; display:grid; grid-template-columns:38px minmax(0,1fr); gap:9px }
+    .ql-tile { width:38px; height:38px }
+    .ql-actions { grid-column:1/-1; gap:6px; justify-content:flex-end }
+    .ql-actions button { padding:8px; flex:1; white-space:nowrap }
+    .ql footer { padding:10px 16px max(10px,env(safe-area-inset-bottom)); gap:6px }
+    .ql:not(.ql-copy) footer button { flex:1; padding-inline:6px; font-size:13px }
+    .ql:not(.ql-copy) .ql-backup { flex-basis:100%; order:1 }
+}
+@media(max-width:380px) {
+    .ql-tools select, .ql-tools label { flex:1 0 100% }
+}
+@media(max-height:570px) {
+    .ql:not(.ql-copy) { max-height:97dvh; display:block }
+    .ql:not([open]) { display:none }
+    .ql-list { overflow:visible }
+    .ql header { padding-block:10px }
+}
